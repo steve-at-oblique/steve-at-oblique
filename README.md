@@ -4,8 +4,8 @@ I'm developing a collection of modern utilities for the Sinclair QL, a computer 
 
 | Project | Description | Binary size |
 |---|---|---:|
-| [QLBrowser](https://github.com/steve-at-oblique/qlbrowser)) | Web browser | ~30 KB |
-| [[SNLTCP](https://github.com/steve-at-oblique/snltcp)] | TCP networking driver | ~14 KB |
+| [QLBrowser](https://github.com/steve-at-oblique/qlbrowser) | Web browser | ~30 KB |
+| [SNLTCP](https://github.com/steve-at-oblique/snltcp) | Network filesystem and TCP socket driver with DNS support | ~14 KB |
 | [qlvi](https://github.com/steve-at-oblique/qlvi) | vi-style text editor | ~12 KB |
 | [SNL](https://github.com/steve-at-oblique/snldriver) | Network filesystem driver | ~5 KB |
 | [qlcat](https://github.com/steve-at-oblique/qlcat) | Text viewer and utility | ~1.4 KB |
