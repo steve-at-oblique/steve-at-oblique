@@ -9,7 +9,7 @@ I'm developing a collection of modern utilities for the Sinclair QL, a computer 
 | [qlvi](https://github.com/steve-at-oblique/qlvi) | vi-style text editor | ~12 KB |
 | [SNL](https://github.com/steve-at-oblique/snldriver) | Network filesystem driver | ~5 KB |
 | [qlcat](https://github.com/steve-at-oblique/qlcat) | Text viewer and utility | ~1.4 KB |
-| [qlls](https://github.com/steve-at-oblique/qlls) | Enhanced directory listing | ~1.4 KB |
+| [qlls](https://github.com/steve-at-oblique/qlls) | Enhanced directory listing | ~1.8 KB |
 | **Total** | | **~64 KB** |
 
 For perspective, the Visual Studio Code application icon (`Code.icns`) installed on my Mac is **372,736 bytes**.
