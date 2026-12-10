@@ -8,9 +8,8 @@ I'm developing a collection of modern utilities for the Sinclair QL, a computer 
 | [SNLTCP](https://github.com/steve-at-oblique/snltcp) | Network filesystem and TCP socket driver with DNS support | ~14 KB |
 | [qlvi](https://github.com/steve-at-oblique/qlvi) | vi-style text editor | ~12 KB |
 | [SNL](https://github.com/steve-at-oblique/snldriver) | Network filesystem driver | ~5 KB |
-| [qlcat](https://github.com/steve-at-oblique/qlcat) | Text viewer and utility | ~1.4 KB |
-| [qlls](https://github.com/steve-at-oblique/qlls) | Enhanced directory listing | ~2 KB |
-| **Total** | | **~64 KB** |
+| [qlbits](https://github.com/steve-at-oblique/qlbits) | Commands CAT, LS, CP, RN, and RM added to SuperBASIC | -7KB |
+| **Total** | | **~68 KB** |
 
 For perspective, the Visual Studio Code application icon (`Code.icns`) installed on my Mac is **372,736 bytes**.
 
